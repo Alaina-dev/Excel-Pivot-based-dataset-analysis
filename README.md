@@ -17,7 +17,7 @@ To improve data readability, column widths were adjusted and numeric values were
 - a.Download the Day_3_Task_1_Bike_Sales_Pivot_Lab.xlsx and open the file in MS 365 Excel online. Click the Insert menu tab and select Pivot Table. In the Create Pivot Table dialog box, make sure New Worksheet is selected and click OK.
 - b.In the PivotTable Fields dialog box, select the following fields: Year, Age Group, Country, and Order Quality.
   
-[task1 Pivot table_](day3_task1_pivot_table.png)
+![task1 Pivot table_](day3_task1_pivot_table.png)
 ### Part2: Visualising Pivot Table Data
 A Pivot Table chart was created using a stacked column chart to visually summarise sales performance. The chart was resized and repositioned for clarity, and formatted with the title “Sales Summary.” This visualisation supports the original objective of identifying under-represented demographic groups and comparing market performance across countries.
 
