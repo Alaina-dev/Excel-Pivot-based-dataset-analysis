@@ -14,8 +14,12 @@ The bicycle sales company wants to determine the purchasing patterns of differen
 ### Part1: Creating an Excel Pivot Table
    #### Create the pivot table
 To improve data readability, column widths were adjusted and numeric values were centre-aligned. The analysis focuses on Year, Age Group, Customer Gender, Country, and Order Quantity, while non-essential fields such as Customer Age, State, Product Category, Sub-Category, and Product were hidden to maintain clarity and focus.
-- a.Download the Day_3_Task_1_Bike_Sales_Pivot_Lab.xlsx and open the file in MS 365 Excel online. Click the Insert menu tab and select Pivot Table. In the Create Pivot Table dialog box, make sure New Worksheet is selected and click OK.
-- b.In the PivotTable Fields dialog box, select the following fields: Year, Age Group, Country, and Order Quality.
+
+A Pivot Table was created in Excel using the Bike Sales dataset to analyse order quantity by age group and country. Initially, the Pivot Table included Year, Age Group, Country, and Order Quantity, grouping countries under each age group and calculating total order quantities. During review, the Year field was removed, as aggregating year values produced no meaningful insight for this analysis.
+
+The Pivot Table was then adjusted to allow expansion and collapse of country-level details within each age group, enabling both high-level and detailed views of the data. To explore an alternative perspective, Country was repositioned as a column field, displaying sales totals by age group across countries.
+
+Further refinements were applied to improve readability and usability. Blank cells were replaced with zero values, numeric columns were centre-aligned, and age groups were reordered from youngest to oldest using filtering and sorting. Finally, Customer Gender was added to the Pivot Table to extend the analysis, with expandable and collapsible views allowing flexible exploration of gender-based patterns within each age group.
   
 ![task1 Pivot table_](day3_task1_pivot_table.png)
 ### Part2: Visualising Pivot Table Data
