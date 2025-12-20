@@ -1,6 +1,5 @@
 # Excel-Pivot-based-dataset-analysis
 Used Excel and Pivot Tables to analyse multiple datasets
-## Day 1
 ## Day 2 Task 1
 ### Required Resources
 [retail_sales_dataset.xlsx](retail_sales_dataset.xlsx)
@@ -21,7 +20,7 @@ Used Excel and Pivot Tables to analyse multiple datasets
 ### 1) Apply filter and sorting to show the best students in each subject.
 ![Day2_task2_1_1](Day2_task2_1_1.png)
 ![Day2_task2_1_2](Day2_task2_1_2.png)
-![Day2_task2_1_2](Day2_task2_1_2.png)
+![Day2_task2_1_3](Day2_task2_1_3.png)
 ### 2) Calculate the average for all students and fill into Column E. (Use formula)
 ![Day2_task2_2](Day2_task2_2.png)
 ### 3) Using the =MAX fucntion, tell me what the students highest score was in column F.
