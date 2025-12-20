@@ -222,86 +222,21 @@ From the Pivot data, we can see that Canada has no customers in the youth or adu
  
  
  
-Day 3: Task 2 
- 
-The dataset below tracks the sales performance of different products in various counties in England. Please paste the dataset into a blank Excel workbook. Your task is to: 
 
-Create a Pivot Table to summarise the data by county and product. 
-Use the SWITCH function to categorise products based on their sales volume. 
- 
- 
-Dataset: 
 
-County 
-Product 
-Sales Volume 
-Yorkshire 
-Laptops 
-500 
-Yorkshire 
-Smartphones 
-200 
-Cornwall 
-Laptops 
-700 
-Cornwall 
-Printers 
-400 
-Lancashire 
-Smartphones 
-150 
-Lancashire 
-Laptops 
-600 
-Essex 
-Printers 
-800 
-Essex 
-Smartphones 
-300 
-Durham 
-Laptops 
-250 
-Durham 
-Printers 
-300 
-Greater Manchester 
-Smartphones 
-600 
-Greater Manchester 
-Laptops 
-400 
-Step 1: Create a Pivot Table 
 
-Select the dataset (columns A to C). 
-Insert a Pivot Table to summarise the data by County in the rows and Products in the columns. Use Sales Volume as the value to be summarised. 
-Step 2: Use the SWITCH Function 
 
-In a new column next to your data, use the SWITCH function to categorise products based on Sales Volume as follows: 
-For sales greater than 600: "High" 
-For sales between 300 and 600: "Medium" 
-For sales less than 300: "Low" 
-SWITCH Function Example: 
 
-=SWITCH(TRUE, C2 > 600, "High", C2 >= 300, "Medium", "Low") 
- 
-Apply this formula to each row, and check if the products are categorised correctly. 
-In ‘Sales Volume’ you need to remove the space after each amount  
-Confirm the data type is numerical 
-Submission: 
+## Day 3: Task 2
+### Objectives
+This dataset captures sales performance across different products and counties in England. The objective is to create a Pivot Table to summarise sales by county and product, and to use the SWITCH function to categorise products based on sales volume.
 
-A completed Pivot Table summarising sales by county and product. 
-A new column in the dataset categorising products by sales volume using the SWITCH function. 
-Please paste your completed work below 
- 
- 
-Print screen 1 
-
- 
-
- 
-
- 
+### Create a Pivot Table 
+Insert a Pivot Table to summarise the data by County in the rows and Products in the columns. Use Sales Volume as the value to be summarised.
+[Pivot table]/(imagines/day3_task2_1.png)
+[Products by sales volume]/(imagines/day3_task2_1.png)
+### Use the SWITCH function 
+A new column in the dataset categorising products by sales volume using the SWITCH function.
  
 ## Day 3: Task 3 
 ### Objectives
@@ -320,6 +255,3 @@ A stacked column chart was created to visualise product revenue by country. The 
 ### 3. Creating a Pie Chart
 A 2D pie chart was created to compare revenue across age groups. The relevant data was selected and visualised using a pie chart, with each segment representing the revenue contribution of an age group. The chart was formatted by adding a descriptive title, positioning the legend to the right, and displaying data labels showing both category names and percentage contributions to enhance interpretability.
 ![task3 Pie Chart](imagines/day3_task3_3.png)
-
-
- 
