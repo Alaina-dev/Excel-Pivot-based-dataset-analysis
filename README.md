@@ -309,9 +309,9 @@ In this lab, Line chart, Column Chart and Pie chart will be to visualise data in
 ### Required Resources
 Microsoft 365 Excel online
 ### 
-![task3 Line Chart](imagines/imagines/day3_task3_1.png)
-![task3 Column Chart](imagines/imagines/day3_task3_2.png)
-![task3 Pie Chart](imagines/imagines/day3_task3_3.png)
+![task3 Line Chart](imagines/day3_task3_1.png)
+![task3 Column Chart](imagines/day3_task3_2.png)
+![task3 Pie Chart](imagines/day3_task3_3.png)
 1.download the data file
 Download the sample file Bike Sales_Visualisations_Lab.xlsx to your OneDrive. Open the downloaded file in MS 365 Excel.
 2.Insert the line chart.
