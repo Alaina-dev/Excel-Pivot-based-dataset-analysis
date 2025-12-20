@@ -308,15 +308,16 @@ Print screen 1
 In this lab, Line chart, Column Chart and Pie chart will be to visualise data in Microsoft Excel. It will assists with the analysis and interpretation of data by graphically presenting relationships and trends.
 ### Required Resources
 Microsoft 365 Excel online
-### Creating a Line Chart
+dataset [Bike_Sales_Visualisations_Lab](Bike_Sales_Visualisations_Lab.xlsx)
+### 1. Creating a Line Chart
 This chart will display the Profit and Revenue for the years 2017, 2018, 2019, 2020 and 2021.
 
 The dataset was downloaded and opened in Excel, containing multiple worksheets used for separate visualisations. A line chart was created using revenue and profit data by year to compare trends over time. The chart was formatted to improve clarity by applying USD currency formatting to the vertical axis, adding a clear title, updating legend labels to reflect annual revenue and profit, repositioning the legend to the right, and labelling both axes. These steps resulted in a clear and interpretable visual comparison of revenue and profit trends across years.
 ![task3 Line Chart](imagines/day3_task3_1.png)
-### Creating a Column Chart
+### 2. Creating a Column Chart
 A stacked column chart was created to visualise product revenue by country. The relevant dataset was selected and inserted using the stacked column chart option, displaying countries on the x-axis and revenue values on the y-axis. The chart was then formatted by adding a clear title, applying currency formatting to the vertical axis, positioning the legend to the right, and labelling both axes to improve clarity and readability.
 ![task3 Column Chart](imagines/day3_task3_2.png)
-### Creating a Pie Chart
+### 3. Creating a Pie Chart
 A 2D pie chart was created to compare revenue across age groups. The relevant data was selected and visualised using a pie chart, with each segment representing the revenue contribution of an age group. The chart was formatted by adding a descriptive title, positioning the legend to the right, and displaying data labels showing both category names and percentage contributions to enhance interpretability.
 ![task3 Pie Chart](imagines/day3_task3_3.png)
 
