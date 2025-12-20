@@ -233,11 +233,11 @@ This dataset captures sales performance across different products and counties i
 
 ### Create a Pivot Table 
 Insert a Pivot Table to summarise the data by County in the rows and Products in the columns. Use Sales Volume as the value to be summarised.
-![Pivot table]/(imagines/day3_task2_1.png)
+![Pivot table](imagines/day3_task2_1.png)
 
 ### Use the SWITCH function 
 A new column in the dataset categorising products by sales volume using the SWITCH function.
-![Products by sales volume]/(imagines/day3_task2_1.png)
+![Products by sales volume](imagines/day3_task2_1.png)
 ## Day 3: Task 3 
 ### Objectives
 In this lab, Line chart, Column Chart and Pie chart will be to visualise data in Microsoft Excel. It will assists with the analysis and interpretation of data by graphically presenting relationships and trends.
