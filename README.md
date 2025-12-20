@@ -1,7 +1,17 @@
 # Excel-Pivot-based-dataset-analysis
 Used Excel and Pivot Tables to analyse multiple datasets
-
- 
+## Day 1
+## Day 2 Task 1
+### Required Resources
+[retail_sales_dataset.xlsx](retail_sales_dataset.xlsx)
+###1.	In the sheet ‘retail_sales_dataset’ add all available data between columns A – H into a ‘table’
+![task1_1](Day2_task1_1.jpg)
+###2.	Using the ‘filter’ function, filter ‘Age’ to ‘largest to smallest’
+![task1_2](Day2_task1_2.jpg)
+###3.	Using the ‘SUM’ function, show me the commission total in cell ‘P10’
+![task1_3](Day2_task1_3.jpg)
+###4.	Using the ‘AVERAGE’ function, show me the average commission in cell ‘P11’
+![task1_4](Day2_task1_4.jpg)
  
  
 ## Day 3: Task 1
