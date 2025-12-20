@@ -5,16 +5,34 @@ Used Excel and Pivot Tables to analyse multiple datasets
 ### Required Resources
 [retail_sales_dataset.xlsx](retail_sales_dataset.xlsx)
 
-###1.	In the sheet ‘retail_sales_dataset’ add all available data between columns A – H into a ‘table’
+### 1.	In the sheet ‘retail_sales_dataset’ add all available data between columns A – H into a ‘table’
 ![task1_1](Day2_task1_1.jpg)
-###2.	Using the ‘filter’ function, filter ‘Age’ to ‘largest to smallest’
+### 2.	Using the ‘filter’ function, filter ‘Age’ to ‘largest to smallest’
 ![task1_2](Day2_task1_2.jpg)
-###3.	Using the ‘SUM’ function, show me the commission total in cell ‘P10’
+### 3.	Using the ‘SUM’ function, show me the commission total in cell ‘P10’
 ![task1_3](Day2_Task1_3.jpg)
-###4.	Using the ‘AVERAGE’ function, show me the average commission in cell ‘P11’
+### 4.	Using the ‘AVERAGE’ function, show me the average commission in cell ‘P11’
 ![task1_4](Day2_Task1_4.jpg)
  
- 
+## Day 2 Task 2
+### Required Resources
+[retail_sales_dataset.xlsx](retail_sales_dataset.xlsx)
+
+### 1) Apply filter and sorting to show the best students in each subject.
+![Day2_task2_1_1](Day2_task2_1_1.png)
+![Day2_task2_1_2](Day2_task2_1_2.png)
+![Day2_task2_1_2](Day2_task2_1_2.png)
+### 2) Calculate the average for all students and fill into Column E. (Use formula)
+![Day2_task2_2](Day2_task2_2.png)
+### 3) Using the =MAX fucntion, tell me what the students highest score was in column F.
+![Day2_task2_3](Day2_task2_3.png)
+### 4) Apply filter and sorting to show the best student in this classroom by average.
+![Day2_task2_4](Day2_task2_4.png)
+### 5) Apply filter and sorting to show the best student in this classroom by highest score.
+![Day2_task2_5](Day2_task2_5.png)
+### 6) Use conditional formatting to clearly identify the highest and lowest average scores
+![Day2_task2_6](Day2_task2_6.png)
+
 ## Day 3: Task 1
 ### Objective
 Enhance learning the basics of creating a pivot table in Microsoft Excel. Pivot tables provide a way to automatically summarise, analyse, explore, and present data. Charts add visualisations to the data in the pivot table that analyses trends and comparisons.
