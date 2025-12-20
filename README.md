@@ -221,11 +221,30 @@ From the Pivot data, we can see that Canada has no customers in the youth or adu
  
  
  
- 
+## Day 3: Task 1
+### Objective
+Enhance learning the basics of creating a pivot table in Microsoft Excel. Pivot tables provide a way to automatically summarise, analyse, explore, and present data. Charts add visualisations to the data in the pivot table that analyses trends and comparisons.
+### Background
+The bicycle sales company wants to determine the purchasing patterns of different demographic groups to identify areas where it needs to concentrate its marketing efforts. The company also wants to see if there are purchasing differences between the countries where it operates.
+### Required Resources
+[Bike_Sales_Pivot_Lab](Day_3_Task_1_Bike_Sales_Pivot_Lab (1).xlsx)
+### Part1: Creating an Excel Pivot Table
+   #### Create the pivot table
+To improve data readability, column widths were adjusted and numeric values were centre-aligned. The analysis focuses on Year, Age Group, Customer Gender, Country, and Order Quantity, while non-essential fields such as Customer Age, State, Product Category, Sub-Category, and Product were hidden to maintain clarity and focus.
+- a.Download the Day_3_Task_1_Bike_Sales_Pivot_Lab.xlsx and open the file in MS 365 Excel online. Click the Insert menu tab and select Pivot Table. In the Create Pivot Table dialog box, make sure New Worksheet is selected and click OK.
+- b.In the PivotTable Fields dialog box, select the following fields: Year, Age Group, Country, and Order Quality.
+[task1 Pivot table_](day3_task1_pivot_table.png)
+### Part2: Visualising Pivot Table Data
+A Pivot Table chart was created using a stacked column chart to visually summarise sales performance. The chart was resized and repositioned for clarity, and formatted with the title “Sales Summary.” This visualisation supports the original objective of identifying under-represented demographic groups and comparing market performance across countries.
 
+The chart reveals that the youth age group consistently records the lowest sales across markets, while adult female customers generate the highest sales overall. These patterns raise important business questions, such as why youth sales are weak globally, why Australia shows sales across nearly all categories except male youth, why adult male sales are absent in France, and why the United Kingdom has only one strong market segment.
 
+To improve interpretability, the chart was further refined to display aggregated values by age group only. Gender-level detail was hidden in the Pivot Table, allowing clearer comparison of sales performance across age groups and countries.
 
+![task1 Pivot table visualisation](day3_task1_visualisation.png)
 
+### Insight
+The analysis shows that Germany’s customer base is concentrated within the adult 35–64 age group. Australia is the only country with sales across all age groups and both genders, indicating broad market coverage. The most profitable segment identified is females aged 35–64 in the United States. In reviewing the visualisations, clustered column charts were found to be more effective than stacked column charts for comparing performance across multiple categories. Additionally, the Pivot data indicates that Canada has no customers in the youth or adult age groups, suggesting an opportunity to expand marketing efforts beyond young adults, with a particular focus on mature consumers.
 
 ## Day 3: Task 2
 ### Objectives
@@ -237,7 +256,7 @@ Insert a Pivot Table to summarise the data by County in the rows and Products in
 
 ### Use the SWITCH function 
 A new column in the dataset categorising products by sales volume using the SWITCH function.
-![Products by sales volume](imagines/day3_task2_1.png)
+![Products by sales volume](imagines/day3_task2_2.png)
 ## Day 3: Task 3 
 ### Objectives
 In this lab, Line chart, Column Chart and Pie chart will be to visualise data in Microsoft Excel. It will assists with the analysis and interpretation of data by graphically presenting relationships and trends.
