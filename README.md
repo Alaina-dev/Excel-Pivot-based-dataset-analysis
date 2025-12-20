@@ -11,7 +11,7 @@ Enhance learning the basics of creating a pivot table in Microsoft Excel. Pivot 
 The bicycle sales company wants to determine the purchasing patterns of different demographic groups to identify areas where it needs to concentrate its marketing efforts. The company also wants to see if there are purchasing differences between the countries where it operates.
 ### Required Resources
 
-[Task 1 Bike sales Pivot table](Day_3_Task_1_Bike_Sales_Pivot_Lab (1).xlsx)
+[Task_1_Bike_Sales_Pivot_Lab](Day_3_Task_1_Bike_Sales_Pivot_Lab (1).xlsx)
 
 ### Part1: Creating an Excel Pivot Table
    #### Create the pivot table
